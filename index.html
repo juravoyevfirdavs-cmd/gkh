@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#081321" />
+  <meta name="description" content="A little world created especially for Gulnoza Kholikova Bekhzadovna. Happy New Year 2027." />
+  <title>For Gulnoza — A Little New Year Wonder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <canvas id="celebrationCanvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Back to beginning"><span class="brand-mark">✳</span><span> A NOTE FOR YOU</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#moments">The feeling</a>
+      <a class="nav-link" href="#words">Words</a>
+      <a class="nav-link" href="#wishes">Wishes</a>
+      <a class="nav-link" href="#letter">A letter</a>
+    </nav>
+    <a class="top-cta" href="#letter">A little surprise <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A NEW YEAR, A NEW CHAPTER <span class="eyebrow-line"></span></div>
+        <p class="hero-kicker">A little world, made with care for</p>
+        <h1>Gulnoza<span class="name-dot">.</span></h1>
+        <p class="full-name">KHOLIKOVA BEKHZADOVNA</p>
+        <p class="hero-description">There are people whose presence makes an ordinary day feel special. Gulnoza, this little world was created to remind you how deeply appreciated you are — today, in the year ahead, and always.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#moments">Step inside <span>↘</span></a>
+          <span class="micro-note"><span class="pulse-dot"></span> A little New Year gift from Mr. F</span>
+        </div>
+        <div class="hero-bottom-note"><span>01 / 05</span><span class="note-rule"></span><span>THE BEGINNING</span></div>
+      </div>
+
+      <div class="portrait-wrap reveal delay-one">
+        <div class="portrait-orbit orbit-a"></div>
+        <div class="portrait-orbit orbit-b"></div>
+        <div class="portrait-orbit orbit-c"></div>
+        <div class="portrait-halo"></div>
+        <div class="portrait-frame">
+          <img src="assets/gulnoza.webp" alt="Portrait of Gulnoza Kholikova Bekhzadovna" />
+        </div>
+        <span class="orbit-star star-one">✦</span>
+        <span class="orbit-star star-two">✧</span>
+        <span class="orbit-star star-three">✳</span>
+        <div class="portrait-caption"><span class="caption-line"></span><span>THE PERSON OF THE MOMENT</span><span class="caption-line"></span></div>
+        <div class="year-stamp"><span>HELLO</span><strong>2027</strong><span>✨</span></div>
+      </div>
+      <div class="hero-side-label">A THOUGHTFUL NEW YEAR GIFT · EST. WITH CARE</div>
+      <a class="scroll-cue" href="#moments"><span></span> SCROLL TO DISCOVER</a>
+    </section>
+
+    <section class="chapter section" id="moments">
+      <div class="chapter-head reveal">
+        <div class="section-index">02 <span>—</span> THE FEELING</div>
+        <p class="eyebrow">A NEW CHAPTER, WITH YOU IN MIND</p>
+        <h2>One chapter closes.<br><em>A thousand wonders wait.</em></h2>
+        <p class="section-intro">As the year turns, I hope life meets you with gentle mornings, unexpected happiness, and countless reasons to believe that beautiful things are still ahead. May 2027 be kind to you in ways both big and small.</p>
+      </div>
+      <div class="moment-grid">
+        <article class="moment-card reveal">
+          <span class="card-number">01</span><span class="card-icon">✧</span>
+          <h3>More reasons<br>to smile</h3>
+          <p>May spontaneous laughter, warm conversations, and simple everyday moments remind you how much happiness life can hold.</p>
+          <span class="card-foot">THE EVERYDAY MAGIC</span>
+        </article>
+        <article class="moment-card featured reveal delay-one">
+          <span class="card-number">02</span><span class="card-icon">❋</span>
+          <h3>Room to<br>become</h3>
+          <p>May you have the courage to follow your dreams, the patience to grow at your own pace, and the confidence to see how far you can go.</p>
+          <span class="card-foot">THE NEXT CHAPTER</span>
+        </article>
+        <article class="moment-card reveal delay-two">
+          <span class="card-number">03</span><span class="card-icon">☾</span>
+          <h3>Peace in<br>your heart</h3>
+          <p>When life feels loud, may you find peace within. May you always feel safe, valued, understood, and surrounded by genuine kindness.</p>
+          <span class="card-foot">THE QUIET BEAUTY</span>
+        </article>
+      </div>
+      <div class="quote-strip reveal"><span class="quote-mark">“</span><p>May life be gentle with your heart,<br>may your dreams find their way to you,<br>and may happiness feel at home beside you.</p><span class="quote-spark">✦</span></div>
+      <div class="chapter-foot"><span>02 / 05</span><span>EVERY ENDING MAKES ROOM FOR A BEGINNING</span></div>
+    </section>
+
+    <section class="words-section section" id="words">
+      <div class="section-index reveal">03 <span>—</span> WORDS TO KEEP</div>
+      <div class="words-layout">
+        <div class="words-heading reveal">
+          <p class="eyebrow">A FEW REMINDERS YOU DESERVE</p>
+          <h2>Never forget<br><em>how special you are.</em></h2>
+          <p>A few little reminders, each carrying a wish for the year ahead. Turn the cards — perhaps one of these words is exactly what you need to hear today.</p>
+          <div class="tap-hint"><span class="tap-icon">↻</span> TAP A CARD TO TURN IT</div>
+        </div>
+        <div class="wish-cards">
+          <button class="wish-card reveal" type="button" aria-label="Flip Radiance card">
+            <span class="card-topline">A NOTE FOR GULNOZA <span>01</span></span><span class="card-symbol">✦</span>
+            <strong>Radiance</strong><small>/ˈreɪ.di.əns/</small><span class="flip-label">TURN THE CARD ↗</span>
+            <span class="card-back"><b>Radiance</b><span>Your own quiet, unmistakable light. May the world give you a thousand reasons to let it shine.</span><i>WITH WARMTH ✦</i></span>
+          </button>
+          <button class="wish-card pale reveal delay-one" type="button" aria-label="Flip Serenity card">
+            <span class="card-topline">A NOTE FOR GULNOZA <span>02</span></span><span class="card-symbol">☾</span>
+            <strong>Serenity</strong><small>/səˈren.ə.ti/</small><span class="flip-label">TURN THE CARD ↗</span>
+            <span class="card-back"><b>Serenity</b><span>May calm find you even on the busiest days, and may your heart always know where it belongs.</span><i>WITH WARMTH ✦</i></span>
+          </button>
+          <button class="wish-card blush reveal delay-two" type="button" aria-label="Flip Flourish card">
+            <span class="card-topline">A NOTE FOR GULNOZA <span>03</span></span><span class="card-symbol">❋</span>
+            <strong>Flourish</strong><small>/ˈflʌr.ɪʃ/</small><span class="flip-label">TURN THE CARD ↗</span>
+            <span class="card-back"><b>Flourish</b><span>May you bloom in your own time, become everything you dream of, and never doubt your worth.</span><i>WITH WARMTH ✦</i></span>
+          </button>
+          <button class="wish-card blue reveal delay-three" type="button" aria-label="Flip Serendipity card">
+            <span class="card-topline">A NOTE FOR GULNOZA <span>04</span></span><span class="card-symbol">✧</span>
+            <strong>Serendipity</strong><small>/ˌser.ənˈdɪp.ə.ti/</small><span class="flip-label">TURN THE CARD ↗</span>
+            <span class="card-back"><b>Serendipity</b><span>May life surprise you with beautiful people, unexpected opportunities, and moments you will treasure.</span><i>WITH WARMTH ✦</i></span>
+          </button>
+        </div>
+      </div>
+      <div class="chapter-foot"><span>03 / 05</span><span>KEEP THE WORDS THAT FEEL LIKE YOU</span></div>
+    </section>
+
+    <section class="wishes-section section" id="wishes">
+      <div class="wishes-top reveal">
+        <div class="section-index">04 <span>—</span> THE WISHES</div>
+        <p class="eyebrow">EVERY GOOD THING, AND MORE</p>
+        <h2>For the dreams<br><em>you hold close.</em></h2>
+        <p class="section-intro">My wish is not simply that you have a happy year. I hope you have a year that feels meaningful — one filled with love, peace, growth, and moments worth remembering.</p>
+      </div>
+      <div class="wishes-list">
+        <div class="wish-row reveal"><span class="wish-emoji">♡</span><div><small>01 / WELL-BEING</small><h3>Good health</h3><p>May you feel strong and well, wake up with hope, rest without worry, and have the energy to enjoy all the beautiful things life brings.</p></div><span class="wish-arrow">↗</span></div>
+        <div class="wish-row reveal"><span class="wish-emoji">✧</span><div><small>02 / HAPPINESS</small><h3>Unforgettable joy</h3><p>May your smile come often, your laughter come freely, and even the simplest days leave you with a happy memory.</p></div><span class="wish-arrow">↗</span></div>
+        <div class="wish-row reveal"><span class="wish-emoji">☆</span><div><small>03 / DREAMS</small><h3>Beautiful achievements</h3><p>May the wishes you whisper to yourself become achievements you celebrate with a proud and happy heart.</p></div><span class="wish-arrow">↗</span></div>
+        <div class="wish-row reveal"><span class="wish-emoji">☼</span><div><small>04 / CONNECTION</small><h3>Love &amp; kind people</h3><p>May you receive the same kindness you give, be loved with sincerity, and always have people beside you who respect and cherish you.</p></div><span class="wish-arrow">↗</span></div>
+        <div class="wish-row reveal"><span class="wish-emoji">∞</span><div><small>05 / POSSIBILITY</small><h3>New adventures</h3><p>May doors open where you once saw walls. May new places, new experiences, and unexpected opportunities make your world wider and brighter.</p></div><span class="wish-arrow">↗</span></div>
+      </div>
+      <div class="chapter-foot"><span>04 / 05</span><span>THE BEST IS STILL UNWRITTEN</span></div>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="letter-glow"></div>
+      <div class="section-index reveal">05 <span>—</span> JUST FOR YOU</div>
+      <div class="letter-content reveal">
+        <div class="envelope-icon">✉</div>
+        <p class="eyebrow">A FINAL MESSAGE, FROM THE HEART</p>
+        <h2>A few honest words.<br><em>And all my affection.</em></h2>
+        <p class="letter-intro">There is something I wanted you to hear, beyond all the wishes and celebrations. Take a moment and open this little letter.</p>
+        <button class="button button-gold open-letter" id="openLetter">Open your letter <span>↗</span></button>
+      </div>
+      <div class="letter-signoff"><span>WITH THE WARMEST WISHES</span><span class="signoff-star">✦</span><span>HAPPY NEW YEAR, GULNOZA</span></div>
+      <div class="celebrate-wrap reveal"><p>LET THE NEW YEAR SHINE</p><button class="button celebrate-button" id="celebrateButton" type="button"><span class="celebrate-icon">✦</span> CELEBRATE 2027 <span class="celebrate-arrow">↗</span></button><span class="celebrate-hint">PRESS AGAIN AND MAKE MORE MAGIC</span></div>
+      <div class="chapter-foot"><span>05 / 05</span><span>HERE'S TO A BEAUTIFUL 2027</span></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-mark">✳</span><span> A NOTE FOR YOU</span></a>
+    <p>Made especially for <strong>Gulnoza Kholikova Bekhzadovna</strong></p>
+    <span>© 2027 · WITH WARMTH</span>
+  </footer>
+
+  <div class="letter-modal" id="letterModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <article class="letter-paper">
+      <button class="modal-close" data-close aria-label="Close letter">×</button>
+      <span class="paper-kicker">A NEW YEAR NOTE · 2027</span>
+      <div class="paper-flower">✳</div>
+      <h2 id="modalTitle">Dear Gulnoza,</h2>
+      <p>As one year gently gives way to another, I hope you leave behind every worry that has made your heart heavy and carry forward every lesson, every strength, and every beautiful part of yourself. You deserve to enter this new chapter with hope in your eyes and peace in your heart.</p>
+      <p>Gulnoza, I wish you mornings that begin with hope, days filled with meaningful moments, and evenings that leave you grateful. May your dreams come closer, your efforts turn into success, and may you never have to question how worthy you are of happiness. When challenges come, may you find strength; when beautiful things happen, may you have someone to share them with.</p>
+      <p>I hope you always see the beauty in yourself that others are lucky enough to see. Keep smiling, keep dreaming, and never make yourself smaller than the wonderful person you are. Whatever this year brings, I hope it brings you closer to everything your heart truly wishes for.</p>
+      <p class="paper-last">Happy New Year, Gulnoza. May 2027 be one of the most beautiful chapters of your life.</p>
+      <p class="paper-love">And, above all, Gulnoza — <em>I love you.</em></p>
+      <div class="paper-sign">With all my heart, <strong>Mr. F</strong> <span>✦</span></div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
